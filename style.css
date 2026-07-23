@@ -1,0 +1,11 @@
+
+
+.genre-menu {
+  display: none;
+}
+
+.genre-btn:focus + .genre-menu,
+.genre-btn:hover + .genre-menu,
+.genre-menu:hover {
+  display: block;
+}
